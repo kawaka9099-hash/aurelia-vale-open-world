@@ -175,3 +175,18 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Aurelia Vale — entry metadata authored for this submission.
+const AURELIA_VALE_ENTRY = {
+  title: "Aurelia Vale",
+  tagline: "Cross six biomes on foot, horse, skiff and buggy to relight the vale",
+  biomes: 6,
+  landmarks: 14,
+  quests: 8,
+  rides: 3,
+  villagers: 18,
+  species: 8,
+  starShards: 30,
+  controls: "WASD move, Shift sprint, E talk/ride, F sword, M map, Q potion, N sound",
+} as const;
+export { AURELIA_VALE_ENTRY };
