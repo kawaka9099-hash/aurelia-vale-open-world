@@ -190,3 +190,15 @@ const AURELIA_VALE_ENTRY = {
   controls: "WASD move, Shift sprint, E talk/ride, F sword, M map, Q potion, N sound",
 } as const;
 export { AURELIA_VALE_ENTRY };
+
+const entryCard = {
+  title: "Ember Vale Roam",
+  genre: "open-world exploration",
+  mood: "quiet wonder with sudden weather",
+  hero: "a lantern keeper crossing flooded meadows",
+  landmarks: ["sunken bell tower", "glass orchard", "windmill reef"],
+  playtimeMinutes: 18,
+  controls: "keyboard and mouse",
+  palette: ["amber", "teal", "bone white"],
+};
+export { entryCard };
